@@ -1,2 +1,2 @@
 # Arrg-Website
-eCommerce website for luxury furniture company
+eCommerce website western luxury company
